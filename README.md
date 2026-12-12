@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://pin.it/E3K4GYQY0">
-    <img src="./assets/access-granted.png" width="100%" alt="Green terminal code on a black screen with the message ACCESS GRANTED">
+    <img src="./assets/access-granted.png" width="100%" alt="mo7mels in a green frame on a black terminal screen">
   </a>
 </p>
 
