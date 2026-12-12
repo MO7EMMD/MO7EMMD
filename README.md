@@ -1,14 +1,13 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-small.svg">
-    <img src="./assets/profile.svg" width="100%" alt="mo7mels (@MO7EMMD) — Software engineer building web tools and Telegram bots.">
-  </picture>
+  <a href="https://pin.it/E3K4GYQY0">
+    <img src="./assets/access-granted.png" width="100%" alt="Green terminal code on a black screen with the message ACCESS GRANTED">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://mo7mels.com/portfolio/"><img src="./assets/portfolio.svg" alt="Explore my portfolio"></a>
-  <a href="https://t.me/Nozvxa"><img src="./assets/telegram.svg" alt="Message @Nozvxa on Telegram"></a>
-  <a href="https://github.com/MO7EMMD?tab=repositories"><img src="./assets/github.svg" alt="Browse my GitHub repositories"></a>
+  <a href="https://mo7mels.com/portfolio/"><img src="./assets/portfolio.svg" width="27%" alt="Explore my portfolio"></a>
+  <a href="https://t.me/Nozvxa"><img src="./assets/telegram.svg" width="27%" alt="Message @Nozvxa on Telegram"></a>
+  <a href="https://github.com/MO7EMMD?tab=repositories"><img src="./assets/github.svg" width="27%" alt="Browse my GitHub repositories"></a>
 </p>
 
 ## What I build
