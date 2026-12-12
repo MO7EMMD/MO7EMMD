@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="294" viewBox="0 0 840 294" role="img" aria-labelledby="title desc">
+  <title id="title">mo7mels · @MO7EMMD</title>
+  <desc id="desc">Software engineer building web tools and Telegram bots. A glowing wireframe planet floats in a terminal window.</desc>
+  <style>
+    @keyframes drift { 50% { transform:translateY(-5px) } }
+    @keyframes orbit { to { stroke-dashoffset:-1000 } }
+    @keyframes spin { to { transform:rotate(360deg) } }
+    @keyframes blink { 50% { opacity:.12 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .frame { animation:drift 6s ease-in-out infinite }
+      .planet { animation:drift 4s ease-in-out -2s infinite }
+      .beam { animation:orbit 9s linear infinite }
+      .satellite { animation:orbit 7s linear -3s infinite }
+      .ring { animation:spin 72s linear infinite }
+      .cursor { animation:blink 1.6s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#131e27"/><stop offset=".56" stop-color="#0b141c"/><stop offset="1" stop-color="#0a1119"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#7cf781" stop-opacity=".32"/><stop offset=".58" stop-color="#3eb59c" stop-opacity=".1"/><stop offset="1" stop-color="#33a29c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sea" cx=".28" cy=".19" r=".83">
+      <stop stop-color="#639252"/><stop offset=".3" stop-color="#295a44"/><stop offset=".64" stop-color="#103138"/><stop offset=".93" stop-color="#081b27"/><stop offset="1" stop-color="#10525c"/>
+    </radialGradient>
+    <linearGradient id="mesh" x1=".3" y1="0" x2=".68" y2="1">
+      <stop stop-color="#edffbf"/><stop offset=".28" stop-color="#b6ff75"/><stop offset=".8" stop-color="#4ce3be"/><stop offset="1" stop-color="#58c9e7"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".5">
+      <stop stop-color="#bbff79"/><stop offset=".5" stop-color="#38524e"/><stop offset="1" stop-color="#50e2cf"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#92dcbe" stroke-opacity=".09"/>
+    </pattern>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".72" fill="#d7ffae" opacity=".48"/>
+    </pattern>
+    <clipPath id="inside"><rect x="3" y="8" width="834" height="281" rx="19"/></clipPath>
+    <clipPath id="near"><rect x="-160" width="320" height="45"/></clipPath>
+    <rect id="window" x="3" y="8" width="834" height="281" rx="19" pathLength="1000"/>
+    <path id="star" d="M0 -6Q.4 -.5 6 0Q.4 .4 0 6Q-.4 .4 -6 0Q-.4 -.5 0 -6" fill="#d7ffbc"/>
+    <g id="longitude">
+      <ellipse rx="16" ry="90"/><ellipse rx="31" ry="90"/><ellipse rx="45" ry="90"/>
+      <ellipse rx="58" ry="90"/><ellipse rx="69" ry="90"/><ellipse rx="78" ry="90"/>
+      <ellipse rx="85" ry="90"/><ellipse rx="89" ry="90"/><path d="M0 -90V90"/>
+    </g>
+    <g id="latitude">
+      <path d="M-90 0Q0 20 90 0M-88.6 -15.6Q0 4.1 88.6 -15.6M-84.6 -30.8Q0 -12 84.6 -30.8M-77.9 -45Q0 -27.7 77.9 -45M-68.9 -57.9Q0 -42.6 68.9 -57.9M-57.9 -68.9Q0 -56 57.9 -68.9M-45 -77.9Q0 -67.9 45 -77.9M-30.8 -84.6Q0 -77.8 30.8 -84.6M-15.6 -88.6Q0 -85.2 15.6 -88.6"/>
+      <path d="M-88.6 15.6Q0 35.3 88.6 15.6M-84.6 30.8Q0 49.6 84.6 30.8M-77.9 45Q0 62.3 77.9 45M-68.9 57.9Q0 73.2 68.9 57.9M-57.9 68.9Q0 81.8 57.9 68.9M-45 77.9Q0 87.9 45 77.9M-30.8 84.6Q0 91.4 30.8 84.6M-15.6 88.6Q0 92 15.6 88.6"/>
+    </g>
+    <ellipse id="track" rx="151" ry="37" pathLength="1000"/>
+  </defs>
+  <g class="frame">
+    <use xlink:href="#window" fill="url(#bg)"/>
+    <g clip-path="url(#inside)">
+      <path d="M425 49H840V290H425Z" fill="url(#grid)"/>
+      <ellipse cx="644" cy="170" rx="220" ry="203" fill="url(#aura)"/>
+      <path d="M3 8H838V49H3Z" fill="#14212b"/>
+      <path d="M3 49H837" stroke="#31414a"/>
+      <circle cx="28" cy="29" r="5" fill="#ff8074"/>
+      <circle cx="47" cy="29" r="5" fill="#ffcd66"/>
+      <circle cx="66" cy="29" r="5" fill="#a8f870"/>
+      <path d="M695 22l6 6-6 6m9 0h8" fill="none" stroke="#bcfc79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="808" y="34" fill="#e1eee9" font-family="Consolas, 'Liberation Mono', monospace" text-anchor="end" font-size="16" letter-spacing="1.4">@MO7EMMD</text>
+      <g font-family="Arial, Helvetica, sans-serif">
+        <text x="38" y="151" font-size="94" font-weight="bold" letter-spacing="-5.3" fill="#f2f9f8">mo<tspan fill="#bbff79">7</tspan>mels</text>
+        <rect x="419" y="144" width="36" height="8" rx="1" fill="#bbff79" class="cursor"/>
+        <text x="44" y="201" font-size="27" letter-spacing=".1" font-weight="bold" fill="#bcfc80">Software Engineer</text>
+        <text x="44" y="242" font-size="22" fill="#d0dfe4">I build web tools and Telegram bots.</text>
+      </g>
+      <use xlink:href="#star" x="522" y="94"/><use xlink:href="#star" x="767" y="226"/>
+      <use xlink:href="#star" x="800" y="146"/><use xlink:href="#star" x="566" y="263"/>
+      <g fill="#abfcd7" opacity=".73">
+        <circle cx="718" cy="72" r="1.8"/><circle cx="495" cy="168" r="1.6"/>
+        <circle cx="507" cy="251" r="1.3"/><circle cx="464" cy="119" r="1"/>
+        <circle cx="774" cy="79" r="1"/><circle cx="785" cy="250" r="1.7"/>
+        <circle cx="727" cy="254" r="1.4"/><circle cx="550" cy="70" r="1.2"/>
+      </g>
+      <g transform="translate(644 171)">
+        <g class="planet">
+          <g class="ring" stroke="#83f5c8" fill="none">
+            <circle r="108" stroke-opacity=".52" stroke-dasharray="1 6" stroke-width="2"/>
+            <circle r="115" stroke-opacity=".34" stroke-dasharray="82 55 6 9 14 75" stroke-width=".9"/>
+          </g>
+          <g transform="rotate(-21)" fill="none">
+            <use xlink:href="#track" stroke="#adffab" stroke-opacity=".57" stroke-width="1.2"/>
+            <ellipse rx="162" ry="43" stroke="#79ddcf" stroke-opacity=".42" stroke-width=".8"/>
+            <use xlink:href="#track" class="satellite" stroke="#eeffcb" stroke-width="7" stroke-dasharray=".1 999.9" stroke-linecap="round"/>
+          </g>
+          <g transform="rotate(18)">
+            <circle r="90" fill="url(#sea)" stroke="url(#mesh)" stroke-width="1.8"/>
+            <circle r="89" fill="url(#dots)"/>
+            <g fill="none" stroke="url(#mesh)" stroke-width="1">
+              <use xlink:href="#longitude" opacity=".85"/>
+              <use xlink:href="#latitude" opacity=".89"/>
+            </g>
+          </g>
+          <g transform="rotate(-21)" fill="none">
+            <path d="M-151 0A151 37 0 0 0 151 0" stroke="#071e23" stroke-opacity=".75" stroke-width="5"/>
+            <path d="M-151 0A151 37 0 0 0 151 0" stroke="#d4ff94" stroke-width="2"/>
+            <path d="M-162 0A162 43 0 0 0 162 0" stroke="#89edda" stroke-width="1"/>
+            <use xlink:href="#track" class="satellite" clip-path="url(#near)" stroke="#f7ffec" stroke-width="7" stroke-dasharray=".1 999.9" stroke-linecap="round"/>
+            <circle cx="-125" cy="20.8" r="10" stroke="#ccff96" stroke-opacity=".4"/>
+            <circle cx="-125" cy="20.8" r="4.5" fill="#ccff96"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <use xlink:href="#window" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+    <use xlink:href="#window" class="beam" fill="none" stroke="#d6ffae" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="40 460"/>
+  </g>
+</svg>
